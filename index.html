@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NammaOne — Web App</title>
+  <meta name="theme-color" content="#0b5d51" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Desktop Side Rail (Adaptive for wide screens) -->
+    <aside class="side-rail">
+      <div class="rail-brand">
+        <div class="brand-badge">N1</div>
+        <div>
+          <div class="brand-title">Namma<span>One</span></div>
+          <div class="brand-sub">Services &bull; Community &bull; Together</div>
+        </div>
+      </div>
+
+      <button class="nav-item active" data-nav="home"><span class="nav-ico">&#127968;</span> Home</button>
+      <button class="nav-item" data-nav="services"><span class="nav-ico">&#128295;</span> Services &amp; Shops</button>
+      <button class="nav-item" data-nav="catalog"><span class="nav-ico">&#128230;</span> Catalog &amp; PDF</button>
+      <button class="nav-item" data-nav="community"><span class="nav-ico">&#128101;</span> Community</button>
+      <button class="nav-item" data-nav="bookings"><span class="nav-ico">&#128197;</span> Bookings</button>
+      <button class="nav-item" data-nav="profile"><span class="nav-ico">&#128100;</span> Profile &amp; Roles</button>
+      <button class="nav-item" data-nav="admin" id="railAdminBtn" style="display:none;"><span class="nav-ico">&#128737;</span> Admin</button>
+
+      <div class="rail-footer">
+        <a href="../privacy-policy.html" target="_blank">Privacy Policy</a> &bull;
+        <a href="../account-deletion.html" target="_blank">Delete Account</a><br />
+        <a href="../index.html">Marketing Website</a>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="mobile-brand">Namma<span>One</span></span>
+          <h1 class="page-heading" id="pageHeading">Home</h1>
+        </div>
+        <div class="topbar-actions">
+          <button class="loc-chip" id="locBtn" title="Choose location">&#128205; <span id="locLabel">Indiranagar</span> &#9662;</button>
+          <button class="sync-badge" id="syncBadge" title="Firebase Cloud Sync Status">Local Mode</button>
+          <button class="icon-btn" id="themeBtn" title="Toggle Dark/Light Theme">&#127769;</button>
+        </div>
+      </header>
+
+      <main class="content" id="viewRoot"></main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="bn-item active" data-nav="home"><span class="bn-ico">&#127968;</span>Home</button>
+    <button class="bn-item" data-nav="services"><span class="bn-ico">&#128295;</span>Services</button>
+    <button class="bn-item" data-nav="community"><span class="bn-ico">&#128101;</span>Community</button>
+    <button class="bn-item" data-nav="bookings"><span class="bn-ico">&#128197;</span>Bookings</button>
+    <button class="bn-item" data-nav="profile"><span class="bn-ico">&#128100;</span>Profile</button>
+  </nav>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="modalBox"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
